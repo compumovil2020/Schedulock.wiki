@@ -2,6 +2,8 @@
 
 ## Lazy Swift
 
+Una analogia al trabajo en equipo de manera segura pero a buen ritmo.
+
 # Nombre del Proyecto
 
 ## ScheduLock
