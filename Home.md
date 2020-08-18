@@ -6,6 +6,8 @@
 
 ## ScheduLock
 
+Una alternativa para aquellas personas que desean organizar mejor todas las actividades que realizan en su día a día, ScheduLock le da la oportunidad a los usuarios de crear, gestionar y personalizar todo tipo de actividades de tal forma que siempre las tenga a la mano.
+
 # Equipo de trabajo
 
 * ### [Andres Camilo Giraldo Gil](https://github.com/AndresCamiloGiraldo)
