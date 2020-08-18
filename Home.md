@@ -6,7 +6,7 @@
 
 ## ScheduLock
 
-# Integrantes
+# Equipo de trabajo
 
 * ### Andres Camilo Giraldo Gil
 * ### Jonathan Esteban Molina Castañeda
