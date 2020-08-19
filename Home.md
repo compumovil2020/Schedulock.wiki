@@ -19,7 +19,9 @@ Una alternativa para aquellas personas que desean organizar mejor todas las acti
 
 * #### [Andres Camilo Giraldo Gil](https://github.com/AndresCamiloGiraldo)
 
-* Foto perfil
+<p align="center">
+ <img width="auto" height="350px" src="https://i.imgur.com/FnwBdVr.jpg">
+</p>
 
 Nació el 29 de abril de 1999, desde pequeño se interesó con la tecnología lo que le llevo a estudiar ingeniería de sistemas en la PUJ
 , actualmente presenta una gran pasión por la programación. Dentro de sus características se encuentra ser carismático, el trabajo en equipo se le da muy bien y siempre trata de apoyar a sus compañeros en lo que necesiten.
