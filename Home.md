@@ -41,6 +41,10 @@ Estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, Oc
 ***
 
 * #### [Sandra Isabel Chavez Alcalde](https://github.com/SandraIsabelChavezAlcalde)
+![](https://www.facebook.com/photo?fbid=1711872705558593&set=a.100946189984594)
+Estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana con énfasis en sistemas de información y gestión,  además de como complemento énfasis en Arquitecturas y Construcción de software.
+
+Me apasionan los temas relacionados con la administración,  gerencia y gestión de software enfocados en la personalización de la información dentro de ambientes nómadas , que  manejen alto flujo de datos y necesiten integrar bases que los proporcionen.
 
 ***
 
