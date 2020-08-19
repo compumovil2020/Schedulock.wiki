@@ -20,7 +20,7 @@ Una alternativa para aquellas personas que desean organizar mejor todas las acti
 * #### [Andres Camilo Giraldo Gil](https://github.com/AndresCamiloGiraldo)
 
 <p align="center">
- <img width="auto" height="350px" src="https://i.imgur.com/FnwBdVr.jpg">
+ <img width="auto" height="350px" src="https://i.imgur.com/iBIRSGZ.jpg">
 </p>
 
 Nació el 29 de abril de 1999, desde pequeño se interesó con la tecnología lo que le llevo a estudiar ingeniería de sistemas en la PUJ
