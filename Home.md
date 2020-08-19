@@ -33,7 +33,7 @@ Nació el 29 de abril de 1999, desde pequeño se interesó con la tecnología lo
   <img src="https://user-images.githubusercontent.com/36902427/61604625-eb10b500-ac07-11e9-863f-044ae5c10f4a.jpeg" width="250" height="335">
 </p>
 
-Estudiante de decimo semestre de ingenieria de sistemas en la Pontificia Universidad Javeriana. Apasionado por los deportes y la tecnologia, con gran capacidad de analisis.
+Estudiante de decimo semestre de ingenieria de sistemas en la Pontificia Universidad Javeriana. Apasionado por los deportes y la tecnologia, con gran capacidad de analisis. Experiencia en diferentes lenguajes y en varios emprendimientos.
 
 ***
 
@@ -55,9 +55,8 @@ Soy estudiante de Ingeneria de Sistemas en la Pontificia Universidad Javeriana, 
 
 * #### [Sandra Isabel Chavez Alcalde](https://github.com/SandraIsabelChavezAlcalde)
 
-Estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana con énfasis en sistemas de información y gestión,  además de como complemento énfasis en Arquitecturas y Construcción de software.
+Estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana con énfasis en sistemas de información y gestión,  además de como complemento énfasis en Arquitecturas y Construcción de software.
 
-Me apasionan los temas relacionados con la administración,  gerencia y gestión de software enfocados en la personalización de la información dentro de ambientes nómadas , que  manejen alto flujo de datos y necesiten integrar bases que los proporcionen.
+Me apasionan los temas relacionados con la administración,  gerencia y gestión de software enfocados en la personalización de la información dentro de ambientes nómadas , que  manejen alto flujo de datos y necesiten integrar bases que los proporcionen.
 
 ***
-
