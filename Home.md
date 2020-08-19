@@ -29,6 +29,11 @@ Nació el 29 de abril de 1999, desde pequeño se interesó con la tecnología lo
 ***
 
 * #### [Jonathan Esteban Molina Castañeda](https://github.com/jonathanMolinaC)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/36902427/61604625-eb10b500-ac07-11e9-863f-044ae5c10f4a.jpeg" width="250" height="335">
+</p>
+
+Estudiante de decimo semestre de ingenieria de sistemas en la Pontificia Universidad Javeriana. Apasionado por los deportes y la tecnologia, con gran capacidad de analisis.
 
 ***
 
