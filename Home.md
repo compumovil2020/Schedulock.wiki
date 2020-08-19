@@ -35,7 +35,7 @@ Nació el 29 de abril de 1999, desde pequeño se interesó con la tecnología lo
 * #### [Juan Sebastian Prado Valero](https://github.com/PradoSebastian)
 
 <p align="center">
- <img width="auto" height="350px" src="https://i.imgur.com/IShMlS6.jpg">
+ <img width="auto" height="250px" src="https://i.imgur.com/IShMlS6.jpg">
 </p>
 
 Estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, Octavo Semestre, nacido el 27 de diciembre de 1999. Le interesa bastante el desarrollo web y móvil, es una persona puntual, responsable y apasionado por aprender nuevas cosas.
