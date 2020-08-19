@@ -38,6 +38,8 @@ Estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, Oc
 
 * #### [Nelson David Jimenez Ortiz](https://github.com/nelsonjimenez1)
 
+Soy estudiante de Ingeneria de Sistemas en la Pontificia Universidad Javeriana, actualmente curso 8 semestre, me gusta aprender cosas sobre programacion ya que representa un desafio para mi.
+
 ***
 
 * #### [Sandra Isabel Chavez Alcalde](https://github.com/SandraIsabelChavezAlcalde)
