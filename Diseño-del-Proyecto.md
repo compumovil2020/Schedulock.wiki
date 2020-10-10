@@ -11,6 +11,4 @@ En este apartado se encuentrań los diagramas del proyecto.
 
 # Diagrama de clases
 
-<p align="center">
- <img width="auto" height="auto" src="https://i.imgur.com/5WZ882N.png">
-</p>
+<p align="center"><img src="https://i.imgur.com/6fMFw14.png" title="source: imgur.com" /></p>
