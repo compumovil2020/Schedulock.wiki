@@ -6,6 +6,15 @@
 # Registro
 <a href="https://imgur.com/F6xTx5i"><img src="https://i.imgur.com/F6xTx5i.png" title="source: imgur.com" /></a>
 ***
+# Ver Perfil -Información
+<a href="https://imgur.com/LsWfmoB"><img src="https://i.imgur.com/LsWfmoB.png" title="source: imgur.com" /></a>
+***
+# Ver Perfil -más Información
+<a href="https://imgur.com/Q5rAyZ0"><img src="https://i.imgur.com/Q5rAyZ0.png" title="source: imgur.com" /></a>
+***
+# Editar Perfil
+<a href="https://imgur.com/vMmr8BR"><img src="https://i.imgur.com/vMmr8BR.png" title="source: imgur.com" /></a>
+***
 # Barra Lateral
 <a href="https://imgur.com/zLxUSQx"><img src="https://i.imgur.com/zLxUSQx.png" title="source: imgur.com" /></a>
 ***
@@ -53,5 +62,14 @@
 ***
 # Chat 
 <a href="https://imgur.com/ijWxDZ6"><img src="https://i.imgur.com/ijWxDZ6.png" title="source: imgur.com" /></a>
+***
+# Mapa
+<a href="https://imgur.com/dQ7Ykbh"><img src="https://i.imgur.com/dQ7Ykbh.png" title="source: imgur.com" /></a>
+***
+# Mostrar Marker
+<a href="https://imgur.com/0qxrBEr"><img src="https://i.imgur.com/0qxrBEr.png" title="source: imgur.com" /></a>
+***
+# Mostrar Ruta
+<a href="https://imgur.com/1YdDuVJ"><img src="https://i.imgur.com/1YdDuVJ.png" title="source: imgur.com" /></a>
 ***
 
