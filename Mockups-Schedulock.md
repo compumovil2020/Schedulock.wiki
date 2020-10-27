@@ -12,6 +12,18 @@
 # Menú Principal
 <a href="https://imgur.com/Nb9Jl7r"><img src="https://i.imgur.com/Nb9Jl7r.png" title="source: imgur.com" /></a>
 ***
+# Calendarios
+<a href="https://imgur.com/IGmkxWq"><img src="https://i.imgur.com/IGmkxWq.png" title="source: imgur.com" /></a>
+***
+# Calendario
+<a href="https://imgur.com/sOJhzES"><img src="https://i.imgur.com/sOJhzES.png" title="source: imgur.com" /></a>
+***
+# Registrar Calendario 
+<a href="https://imgur.com/gqjGheo"><img src="https://i.imgur.com/gqjGheo.png" title="source: imgur.com" /></a>
+***
+# Actividades del día
+<a href="https://imgur.com/qkHmb7M"><img src="https://i.imgur.com/qkHmb7M.png" title="source: imgur.com" /></a>
+***
 # Notas
 <a href="https://imgur.com/71Mv18p"><img src="https://i.imgur.com/71Mv18p.png" title="source: imgur.com" /></a>
 ***
@@ -21,7 +33,7 @@
 # Editar Nota
 <a href="https://imgur.com/k8XeucG"><img src="https://i.imgur.com/k8XeucG.png" title="source: imgur.com" /></a>
 ***
-# Editar Nota Actividad
+# Crear Nota Actividad
 <a href="https://imgur.com/l3G3t0v"><img src="https://i.imgur.com/l3G3t0v.png" title="source: imgur.com" /></a>
 ***
 # Crear Nota 
@@ -29,5 +41,8 @@
 ***
 # Logros
 <a href="https://imgur.com/UwT5k4h"><img src="https://i.imgur.com/UwT5k4h.png" title="source: imgur.com" /></a>
+***
+# Chat 
+<a href="https://imgur.com/ijWxDZ6"><img src="https://i.imgur.com/ijWxDZ6.png" title="source: imgur.com" /></a>
 ***
 
