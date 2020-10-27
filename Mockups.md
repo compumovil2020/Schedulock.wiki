@@ -1,1 +1,1 @@
-[Mockups de Schedulock](https://github.com/compumovil2020/Schedulock/blob/master/Archivos/ScheduLock%20Mockups.pdf)
+<a href="https://imgur.com/iJ3vkKO"><img src="https://i.imgur.com/iJ3vkKO.png" title="Login" /></a>
