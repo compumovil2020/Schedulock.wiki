@@ -24,6 +24,15 @@
 # Actividades del día
 <a href="https://imgur.com/qkHmb7M"><img src="https://i.imgur.com/qkHmb7M.png" title="source: imgur.com" /></a>
 ***
+# Ver Actividad
+<a href="https://imgur.com/SujSJmO"><img src="https://i.imgur.com/SujSJmO.png" title="source: imgur.com" /></a>
+***
+# Registrar Actividad
+<a href="https://imgur.com/7xLgvCq"><img src="https://i.imgur.com/7xLgvCq.png" title="source: imgur.com" /></a>
+***
+# Notificar Actividad
+<a href="https://imgur.com/aUtUxKR"><img src="https://i.imgur.com/aUtUxKR.png" title="source: imgur.com" /></a>
+***
 # Notas
 <a href="https://imgur.com/71Mv18p"><img src="https://i.imgur.com/71Mv18p.png" title="source: imgur.com" /></a>
 ***
