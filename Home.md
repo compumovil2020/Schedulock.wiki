@@ -12,7 +12,8 @@ Una analogia al trabajo en equipo de manera segura pero a buen ritmo.
 
 Una alternativa para aquellas personas que desean organizar mejor todas las actividades que realizan en su día a día, ScheduLock le da la oportunidad a los usuarios de crear, gestionar y personalizar todo tipo de actividades de tal forma que siempre las tenga a la mano.
 
-<div style="text-align: center"><img src="https://i.imgur.com/aVDtkgL.jpg" title="source: imgur.com" /> </div>
+<img src="https://i.imgur.com/aVDtkgL.jpg" title="source: imgur.com" />
+
 ***
 
 # Equipo de trabajo
