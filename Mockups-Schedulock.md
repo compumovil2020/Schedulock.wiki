@@ -72,4 +72,10 @@
 # Mostrar Ruta
 <a href="https://imgur.com/1YdDuVJ"><img src="https://i.imgur.com/1YdDuVJ.png" title="source: imgur.com" /></a>
 ***
+# Hábitos
+<a href="https://imgur.com/0etc8Bs"><img src="https://i.imgur.com/0etc8Bs.png" title="source: imgur.com" /></a>
+***
+# Registrar Hábitos
+<a href="https://imgur.com/JvbG7Pc"><img src="https://i.imgur.com/JvbG7Pc.png" title="source: imgur.com" /></a>
+***
 
