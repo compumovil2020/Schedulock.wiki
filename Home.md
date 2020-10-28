@@ -51,7 +51,7 @@ Estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, Oc
 * #### [Nelson David Jimenez Ortiz](https://github.com/nelsonjimenez1)
 
 <p align="center">
- <img width="auto" height="250px" src="https://imgur.com/edPdQNm">
+ <img width="auto" height="250px" src="https://i.imgur.com/edPdQNm.jpg">
 </p>
 
 Soy estudiante de Ingeneria de Sistemas en la Pontificia Universidad Javeriana, actualmente curso 8 semestre, me gusta aprender cosas sobre programacion ya que representa un desafio para mi.
