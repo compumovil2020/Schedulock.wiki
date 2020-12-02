@@ -40,7 +40,7 @@ Estudiante de decimo semestre de ingenieria de sistemas en la Pontificia Univers
 
 ***
 
-* #### [Juan Sebastian Prado Valero](https://github.com/PradoSebastian)
+* #### [Juan Sebastián Prado Valero](https://github.com/PradoSebastian)
 
 <p align="center">
  <img width="auto" height="250px" src="https://i.imgur.com/IShMlS6.jpg">
